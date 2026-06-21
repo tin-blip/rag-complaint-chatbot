@@ -1,289 +1,56 @@
-# ============================================
 # Python
-# ============================================
-
-# Byte-compiled / optimized / DLL files
 pycache/
-*.py[cod]
-*$py.class
-*.so
+*.pyc
+*.pyo
 *.pyd
-
-# Distribution / packaging
 .Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
+venv/
+env/
+.env
 
-# PyInstaller
-*.manifest
-*.spec
-
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
-
-# Unit test / coverage reports
-htmlcov/
-.tox/
-.nox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.py,cover
-.hypothesis/
-.pytest_cache/
-cover/
-
-# Jupyter Notebooks
+# Jupyter Notebook
 .ipynb_checkpoints/
 *.ipynb_checkpoints
-*.ipynb
 
-# IPython
-profile_default/
-ipython_config.py
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# pyenv
-.python-version
+# OS
+.DS_Store
+Thumbs.db
 
-# mypy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pyre type checker
-.pyre/
-
-# ============================================
-# Data Files (LARGE FILES - IMPORTANT!)
-# ============================================
-
-# Raw data files (large)
+# Large Data Files (ONLY these)
 data/raw/*.csv
 data/raw/*.zip
 data/raw/*.parquet
 data/raw/*.h5
-data/raw/*.hdf5
-!data/raw/.gitkeep
 
-# Processed data
-data/processed/*.csv
-data/processed/*.parquet
-data/processed/*.h5
-!data/processed/.gitkeep
-
-# Vector stores (large)
+# Vector Store (large)
 vector_store/
 chromadb/
-faiss_index/
 *.faiss
 *.index
 
-# Embeddings
-*.embeddings
-*.npz
-*.npy
-
-# ============================================
-# Environment
-# ============================================
-
-# Virtual Environment
-venv/
-env/
-ENV/
-env.bak/
-venv.bak/
-.venv/
-
-# Conda
-anaconda3/
-miniconda3/
-envs/
-
-# Environment variables
-.env
-.env.local
-.env.*.local
-
-# ============================================
-# IDE / Editor
-# ============================================
-
-# VS Code
-.vscode/
-*.code-workspace
-.vscode/
-
-# PyCharm
-.idea/
-*.iml
-*.iws
-.idea_modules/
-
-# Sublime Text
-*.sublime-project
-*.sublime-workspace
-
-# Atom
-.atom/
-
-# Vim
-*.swp
-*.swo
-*~
-
-# Emacs
-*~
-
-# ============================================
-# OS Generated
-# ============================================
-
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Windows
-Thumbs.db
-ehthumbs.db
-Desktop.ini
-$RECYCLE.BIN/
-
-# Linux
+# Logs and temp
 *.log
 *.tmp
-
-# ============================================
-# Logs and Temporary Files
-# ============================================
-
-# Logs
 logs/
-*.log
-*.out
-
-# Temporary files
-tmp/
 temp/
-*.tmp
-*.temp
-
-# Backup files
-*.bak
-*.backup
-
-# ============================================
-# Project Specific
-# ============================================
 
 # Reports
 reports/*.html
 reports/*.pdf
-!reports/.gitkeep
 
 # Models
-models/
 *.pkl
 *.joblib
 *.h5
-*.pb
-*.onnx
 
-# Evaluation results
-evaluation_results.json
-*.eval
-
-# Screenshots for reports
-*.png
-*.jpg
-*.gif
-!README.md
-!docs/
-
-# ============================================
-# Testing
-# ============================================
-
-# Pytest
-.pytest_cache/
-
-# ============================================
-# Documentation
-# ============================================
-
-# Sphinx
-docs/_build/
-docs/api/
-
-# ============================================
-# Docker
-# ============================================
-
-.dockerignore
-Dockerfile
-docker-compose.yml
-
-# ============================================
-# Secrets and Keys
-# ============================================
-
-# API keys
+# Misc
 *.key
 *.pem
-*.crt
-*.csr
 secrets/
-secrets.json
 config.json
-
-# ============================================
-# Database
-# ============================================
-
-*.db
-*.sqlite
-*.sqlite3
-
-# ============================================
-# Jupyter Notebook Extensions
-# ============================================
-
-.nbgrader/
-jupyter_notebook_config.py
-
-# Navigate to project root
-cd rag-complaint-chatbot
-
-# Create .gitignore with the content above
-# (Copy and paste the content into .gitignore)
-
-# Create .gitkeep files
-mkdir -p data/raw data/processed vector_store logs reports
-touch data/raw/.gitkeep
-touch data/processed/.gitkeep
-touch vector_store/.gitkeep
-touch logs/.gitkeep
-touch reports/.gitkeep
-
-# Verify files to commit (should NOT show large data files)
-git status
